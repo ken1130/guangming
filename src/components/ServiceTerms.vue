@@ -5,7 +5,7 @@ import { serviceTerms } from '../data/company'
 <template>
   <section class="terms">
     <div class="wrap grid">
-      <h2>報價、送貨、付款</h2>
+      <h2>報價與送貨</h2>
       <dl>
         <div v-for="t in serviceTerms" :key="t.term">
           <dt>{{ t.term }}</dt>
