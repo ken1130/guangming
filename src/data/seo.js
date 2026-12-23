@@ -7,8 +7,8 @@ import { FOUNDING_YEAR } from '../utils/years'
 
 export const SITE_URL = 'https://guangming.vercel.app'
 
-// Google Search Console 的「HTML 標記」驗證碼（content 裡的那串），申請後填入
-export const GOOGLE_SITE_VERIFICATION = ''
+// Google Search Console 的「HTML 標記」驗證碼（content 裡的那串），移除會失去驗證
+export const GOOGLE_SITE_VERIFICATION = '4rgi8IJqzFW035MDyGYtNP8_gE_AiJGrk3YULO-dK3s'
 
 export const pages = [
   {
