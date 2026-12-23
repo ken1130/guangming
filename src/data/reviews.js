@@ -1,6 +1,7 @@
 // 客戶評價（內容沿用原網站）
 
-export const googleRating = { score: '4.9', count: 112 }
+// 依 Google 商家檔案（2026-12-23）；評論數增加後記得更新
+export const googleRating = { score: '5.0', count: 16 }
 
 export const reviews = [
   { text: '合作十幾年了，李老闆做生意實在，叫貨從沒缺過。衛生紙品質穩定，我們飯店一直用同一款。', name: '陳小姐', role: '汽車旅館採購經理' },
