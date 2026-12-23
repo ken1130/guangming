@@ -49,14 +49,20 @@ const categories = productCategories.map((category) => ({
           <p class="cat-desc">{{ c.desc }}</p>
           <ul class="shelf">
             <li v-for="p in c.products" :key="p.name">
-              <button type="button" class="product" @click="selected = p">
+              <!-- aria-label 讓螢幕閱讀器只唸一次品名，圖片的 alt 則留給圖片搜尋 -->
+              <button
+                type="button"
+                class="product"
+                :aria-label="[p.name, p.spec].filter(Boolean).join('，')"
+                @click="selected = p"
+              >
                 <span class="stage">
                   <img
                     :src="p.src"
                     :width="p.width"
                     :height="p.height"
                     :style="{ '--scale': p.scale || 1 }"
-                    alt=""
+                    :alt="p.name"
                     loading="lazy"
                     decoding="async"
                   />

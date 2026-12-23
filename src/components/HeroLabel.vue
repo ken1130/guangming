@@ -19,13 +19,12 @@ const lineup = [
   <section class="hero wrap">
     <div class="label">
       <div class="label-main">
-        <h1>{{ company.labelName }}</h1>
+        <p class="label-name">{{ company.labelName }}</p>
         <a :href="company.phone.href" class="tel">TEL:{{ company.phone.display }}</a>
       </div>
       <div class="label-side">
-        <p>
-          台中飯店、按摩會館、餐廳的清潔耗材批發。衛生紙、紙杯、垃圾袋、清潔劑、床巾，一通電話叫齊。
-        </p>
+        <h1>台中清潔用品批發</h1>
+        <p>飯店、按摩會館、餐廳要用的衛生紙、紙杯、垃圾袋、清潔劑、床巾，一通電話叫齊。</p>
         <router-link :to="{ path: '/', hash: '#products' }" class="btn btn-white">看產品目錄</router-link>
       </div>
     </div>
@@ -67,7 +66,9 @@ const lineup = [
   /* 下方留給商品：商品有四分之一站到貼紙外面 */
   padding-bottom: calc(var(--shelf-h) * 0.75 + 36px);
 }
-h1 {
+.label-name {
+  font-family: var(--display);
+  font-weight: 900;
   font-size: 10.4cqw;
   line-height: 1.12;
   letter-spacing: 0.02em;
@@ -83,6 +84,7 @@ h1 {
 }
 .tel:hover { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.12em; }
 .label-side { padding-bottom: 1cqw; }
+h1 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); margin-bottom: 8px; }
 .label-side p { margin-bottom: 20px; }
 
 .lineup {
@@ -115,7 +117,7 @@ h1 {
 
 @media (max-width: 1000px) {
   .label { grid-template-columns: 1fr; align-items: start; }
-  h1 { font-size: 15.4cqw; letter-spacing: 0; }
+  .label-name { font-size: 15.4cqw; letter-spacing: 0; }
   .tel { font-size: 10.6cqw; }
   .label-side { max-width: 34em; }
 }
