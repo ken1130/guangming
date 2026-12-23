@@ -8,11 +8,9 @@ const digits = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '
 // 阿拉伯數字轉中文數字（支援 0–99）
 export function toChineseNumeral(n) {
   if (n < 10) return digits[n]
-  if (n === 10) return '十'
-  if (n < 20) return '十' + digits[n - 10]
-  const tens = Math.floor(n / 10)
+  if (n < 20) return '十' + (n === 10 ? '' : digits[n - 10])
   const ones = n % 10
-  return digits[tens] + '十' + (ones === 0 ? '' : digits[ones])
+  return digits[Math.floor(n / 10)] + '十' + (ones === 0 ? '' : digits[ones])
 }
 
 // 自創立以來的年數
@@ -23,9 +21,4 @@ export function yearsSinceFounding() {
 // 中文數字版本 (e.g. 33 → "三十三")
 export function yearsSinceFoundingZh() {
   return toChineseNumeral(yearsSinceFounding())
-}
-
-// 每字間空格的寬鬆排版版本 (e.g. "三 十 三")
-export function yearsSinceFoundingZhSpaced() {
-  return yearsSinceFoundingZh().split('').join(' ')
 }
