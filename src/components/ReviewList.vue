@@ -5,13 +5,13 @@ import { googleRating, reviews } from '../data/reviews'
 <template>
   <section class="reviews wrap">
     <div>
-      <h2>合作店家怎麼說</h2>
+      <h2>客人怎麼說</h2>
       <p class="rating">Google 評分 {{ googleRating.score }}，{{ googleRating.count }} 則評論</p>
     </div>
     <ul>
       <li v-for="r in reviews" :key="r.name">
         <blockquote>{{ r.text }}</blockquote>
-        <p class="who"><b>{{ r.name }}</b>{{ r.role }}</p>
+        <p class="who"><b>{{ r.name }}</b>Google 評論</p>
       </li>
     </ul>
   </section>
