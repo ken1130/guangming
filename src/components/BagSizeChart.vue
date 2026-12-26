@@ -5,7 +5,7 @@ import { bagSizes } from '../data/products'
 
 <template>
   <figure class="size-chart">
-    <figcaption>尺寸等比例對照，顏色就是包裝的顏色（寬 × 高，公分）</figcaption>
+    <figcaption>尺寸等比例對照（寬 × 高，公分）</figcaption>
     <ul>
       <li v-for="s in bagSizes" :key="s.name" :style="{ flexGrow: s.width }">
         <span

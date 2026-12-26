@@ -26,16 +26,16 @@ export const productCategories = [
   {
     id: 'tissue',
     name: '衛生清潔用品',
-    desc: '衛生紙、擦手紙、紙毛巾',
+    desc: '衛生紙、擦手紙、濕紙巾',
     products: [
-      { name: '擦手紙（厚）', image: 'towel-hand', spec: '雙層' },
+      { name: '擦手紙', image: 'towel-hand', spec: '100% 純紙漿，觸感好\nISO 認證工廠製造' },
       { name: '優活大抽衛生紙', image: 'livi-pull', spec: '100 抽／包' },
-      { name: '優活大捲衛生紙', image: 'livi-jumbo' },
-      { name: '優活小捲衛生紙', image: 'livi-roll', spec: '230 張 × 6 捲' },
+      { name: '優活大捲衛生紙', image: 'livi-jumbo', spec: '12 大捲／箱' },
+      { name: '優活小捲衛生紙', image: 'livi-roll', spec: '60 捲／箱' },
       { name: '優活小抽', image: 'livi-small', spec: '300 抽／包', scale: 0.86 },
-      { name: '嬌采抽取式衛生紙', image: 'jiaocai-pull', spec: '48 包／箱' },
-      { name: '平板衛生紙', image: 'flat-tissue', spec: '雪柔 6 包入' },
-      { name: '紙毛巾', image: 'paper-towel' },
+      { name: '抽取式衛生紙', image: 'jiaocai-pull', spec: '48 包／箱\n100% 原生紙漿' },
+      { name: '正隆平板衛生紙', image: 'flat-tissue', spec: '雪柔 6 包入' },
+      { name: '濕紙巾', image: 'paper-towel', spec: '900 條／箱' },
       { name: '嬌采大捲衛生紙', image: 'jiaocai-jumbo', spec: '12 入（3 入 × 4 袋）' }
     ]
   },
@@ -48,7 +48,7 @@ export const productCategories = [
       { name: '垃圾袋（中）', image: 'bag-m', spec: '56 × 68 cm', scale: 0.84 },
       { name: '垃圾袋（大）', image: 'bag-l', spec: '64 × 78 cm', scale: 0.92 },
       { name: '垃圾袋（特大）', image: 'bag-xl', spec: '72 × 92 cm' },
-      { name: '捲筒清潔袋（超大）', image: 'bag-xxl', spec: '95 × 120 cm\n黑色、灰色' }
+      { name: '捲筒厚清潔袋（超大）', image: 'bag-xxl', spec: '95 × 120 cm\n黑色、灰色' }
     ]
   },
   {
@@ -57,8 +57,7 @@ export const productCategories = [
     desc: '按摩油、油壓包、沐浴乳，會館專用規格',
     products: [
       { name: '1+2+1 油壓包', image: 'massage-pack' },
-      { name: '康禮士水果油', image: 'qunicy-oil', spec: '4000 ml' },
-      { name: '水果油', image: 'fruit-oil' },
+      { name: '康禮士按摩油', image: 'qunicy-oil', spec: '4000 ml' },
       { name: '沐浴乳（無香味）', image: 'body-wash', spec: '2000 ml' }
     ]
   },
