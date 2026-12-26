@@ -54,11 +54,12 @@ export const productCategories = [
   {
     id: 'massage',
     name: '按摩護理用品',
-    desc: '按摩油、油壓包、沐浴乳，會館專用規格',
+    desc: '按摩油、油壓包、沐浴乳、安全套，會館專用規格',
     products: [
       { name: '1+2+1 油壓包', image: 'massage-pack' },
       { name: '康禮士按摩油', image: 'qunicy-oil', spec: '4000 ml' },
-      { name: '沐浴乳（無香味）', image: 'body-wash', spec: '2000 ml' }
+      { name: '沐浴乳（無香味）', image: 'body-wash', spec: '2000 ml' },
+      { name: '安全套', image: 'condom', spec: '144 入／包\n台灣工廠製造\n國際 ISO、國家 QMS\n工廠雙重認證' }
     ]
   },
   {
