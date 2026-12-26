@@ -1,19 +1,18 @@
 <script setup>
 import { company } from '../data/company'
 import { productImage } from '../data/products'
-import { FOUNDING_YEAR, yearsSinceFoundingZh } from '../utils/years'
+import { FOUNDING_YEAR } from '../utils/years'
 import PaperTimeline from './PaperTimeline.vue'
 import ServiceTerms from './ServiceTerms.vue'
 import ContactSection from './ContactSection.vue'
 
-const yearsZh = yearsSinceFoundingZh()
 const cup = productImage('cup-hero')
 
 const values = [
   { name: '品質', desc: '每一項進貨都親自挑選把關，耐用、量足，才是商家要的。' },
   { name: '誠信', desc: '不二價、不灌水，不推銷用不到的東西。' },
   { name: '可靠', desc: '叫貨不耽誤，三十多年來這是基本功。' },
-  { name: '長久', desc: `和老客戶一起走過${yearsZh}年，還想再走三十年。` }
+  { name: '長久', desc: '和老客戶一起走過 30 餘年，還想再走三十年。' }
 ]
 </script>
 
@@ -27,7 +26,7 @@ const values = [
         從一台小貨車、幾箱衛生紙開始，{{ company.founder }}先生在台中北屯創立了{{ company.name }}。
       </p>
       <p>
-        {{ yearsZh }}年後，全台中有超過 500 家飯店、按摩會館和在地商家跟我們叫貨。
+        30 餘年走來，一路兢兢業業，誠心經營，目前已累積了無數忠實的老客戶。
       </p>
     </div>
     <img :src="cup.large" :width="cup.width" :height="cup.height" alt="印有光明清潔用品貼紙與電話的紙杯" />
@@ -40,7 +39,7 @@ const values = [
       <span class="phrase">做生意，</span><span class="phrase">品質是根，</span><span class="phrase">誠信是魂</span>
     </h2>
     <div class="letter">
-      <p>{{ yearsZh }}年前，我抱著一股衝勁開始這份生意，那時候只想著一件事：要讓台中的商家買到最實在的東西。</p>
+      <p>30 餘年前，我抱著一股衝勁開始這份生意，那時候只想著一件事：要讓台中的商家買到最實在的東西。</p>
       <p>幾十年過去了，配合的商家很多都是一起老去的朋友。他們相信我不是因為價格最便宜，而是因為東西從來不會出包、叫貨從來不會耽誤。</p>
       <p>時代在變，做生意的方式也要跟著變。但核心的東西沒變：賣好東西、說實在話、做長久的生意。這就是光明的招牌。</p>
       <p class="sign">創辦人 {{ company.founder }}</p>
@@ -49,7 +48,7 @@ const values = [
 
   <section id="values" class="values wrap">
     <h2>
-      <span class="phrase">四件事，</span><span class="phrase">{{ yearsZh }}年沒變過</span>
+      <span class="phrase">四件事，</span><span class="phrase">30 餘年沒變過</span>
     </h2>
     <ul>
       <li v-for="v in values" :key="v.name">

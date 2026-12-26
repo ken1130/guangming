@@ -36,6 +36,7 @@
   "nonwoven-box": [440, 437, 1000],
   "towel-box": [440, 435, 1000],
   "bed-roll": [440, 285, 1000],
+  "bed-roll-set": [381, 440, 866],
   "cup-hero": [360, 440, 757],
   "detergent-hero": [385, 440, 692]
 }

@@ -24,7 +24,7 @@ const lineup = [
       </div>
       <div class="label-side">
         <h1>台中清潔用品批發</h1>
-        <p>飯店、按摩會館、餐廳要用的衛生紙、紙杯、垃圾袋、清潔劑、床巾，一通電話叫齊。</p>
+        <p>養生會館、診所、餐廳要用的衛生紙、擦手紙、紙杯、垃圾袋、清潔劑、床巾，一應俱全，一通電話叫齊。</p>
         <router-link :to="{ path: '/', hash: '#products' }" class="btn btn-white">看產品目錄</router-link>
       </div>
     </div>

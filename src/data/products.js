@@ -14,14 +14,13 @@ export const productCategories = [
   {
     id: 'cups',
     name: '紙杯專用',
-    desc: '營業用飲水紙杯、塑膠杯、縮小紙杯',
+    desc: '營業用飲水紙杯、塑膠杯',
     products: [
       { name: '空白紙杯 6.5oz', image: 'cup-65', scale: 0.86 },
       { name: '空白紙杯 7oz', image: 'cup-7', scale: 0.93 },
       { name: '空白紙杯 9oz', image: 'cup-9' },
       { name: '空白紙杯樣式', image: 'cup-sample' },
-      { name: '塑膠杯', image: 'cup-plastic', spec: 'AO-170 捲邊杯' },
-      { name: '縮小紙杯', image: 'cup-small', scale: 0.8 }
+      { name: '塑膠杯', image: 'cup-plastic', spec: 'AO-170 捲邊杯' }
     ]
   },
   {
@@ -43,7 +42,7 @@ export const productCategories = [
   {
     id: 'bags',
     name: '環保垃圾袋',
-    desc: '小到超大五種尺寸，看包裝顏色就能分',
+    desc: '小到超大五種尺寸',
     products: [
       { name: '垃圾袋（小）', image: 'bag-s', spec: '48 × 62 cm', scale: 0.76 },
       { name: '垃圾袋（中）', image: 'bag-m', spec: '56 × 68 cm', scale: 0.84 },
@@ -68,26 +67,26 @@ export const productCategories = [
     name: '清潔用品',
     desc: '洗劑、漂白水、除油劑、洗衣粉',
     products: [
-      { name: '洗潔精', image: 'dish-soap' },
-      { name: '漂白水', image: 'bleach' },
-      { name: '地板清潔劑', image: 'floor', spec: 'ISO 認證' },
-      { name: '玻璃清潔劑', image: 'glass', spec: 'ISO 認證' },
-      { name: '浴廁清潔劑', image: 'bath', spec: 'ISO 認證' },
-      { name: '潤膚洗手乳', image: 'hand-soap', spec: 'ISO 認證' },
+      { name: '地板清潔劑', image: 'floor', spec: 'ISO 認證工廠製造' },
+      { name: '玻璃清潔劑', image: 'glass', spec: 'ISO 認證工廠製造' },
+      { name: '浴廁清潔劑', image: 'bath', spec: 'ISO 認證工廠製造' },
+      { name: '潤膚洗手乳', image: 'hand-soap', spec: 'ISO 認證工廠製造' },
       { name: '強效泡沫除油劑', image: 'degreaser', spec: '焦炭剋星' },
+      { name: '洗潔精', image: 'dish-soap', spec: '不咬手新配方' },
+      { name: '漂白水', image: 'bleach' },
       { name: '妙管家洗衣粉', image: 'detergent', spec: '10 kg', scale: 0.9 }
     ]
   },
   {
     id: 'linen',
     name: '毛巾寢具用品',
-    desc: '布織布浴巾、紙浴巾、床巾，飯店民宿常用',
+    desc: '布織布浴巾、紙浴巾、床巾，養生會館、診所常用',
     products: [
       { name: '布織布浴巾', image: 'nonwoven' },
       { name: '無塵紙浴巾', image: 'dustfree' },
       { name: '布織布（箱）', image: 'nonwoven-box', spec: '60 × 100 cm\n40 張／包，10 包／箱' },
       { name: '紙浴巾（箱）', image: 'towel-box', spec: '60 × 100 cm\n20 張／包，20 包／箱' },
-      { name: '床巾', image: 'bed-roll', spec: '80 × 180 cm' }
+      { name: '床巾', image: 'bed-roll-set', spec: '80 × 180 cm\n桃粉色 30G\n50 張／捲，6 捲／箱' }
     ]
   }
 ]
