@@ -59,6 +59,9 @@ import { company } from '../data/company'
 }
 .phone:hover { color: var(--green-deep); }
 
+@media (max-height: 480px) {
+  .site-header { position: static; }
+}
 /* 手機版：電話改由畫面底部的撥號列負責 */
 @media (max-width: 760px) {
   .phone, .wide { display: none; }

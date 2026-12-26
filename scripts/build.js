@@ -24,15 +24,27 @@ function replaceOnce(html, target, content) {
   return html.replace(target, () => content)
 }
 
+// 中文字型很大，只向 Google Fonts 要網站實際用到的字，手機才不會等很久、字型一塊一塊換上去
+function fontText(html) {
+  const ascii = Array.from({ length: 94 }, (_, i) => String.fromCharCode(33 + i))
+  const used = html.match(/[^\x00-\x7f]/gu) || []
+  return encodeURIComponent([...new Set([...ascii, ...used])].sort().join(''))
+}
+
 async function prerender() {
   const { pages, headTags, render, robotsTxt, sitemapXml } = require(path.join(ssrDir, 'server.js'))
   const template = fs
     .readFileSync(path.join(dist, 'index.html'), 'utf8')
     .replace(/<title>.*?<\/title>/s, '')
 
-  for (const page of pages) {
+  const bodies = await Promise.all(pages.map((page) => render(page.path)))
+  // 每一頁用同一份字型，換頁時不必重新下載
+  const text = fontText(bodies.join(''))
+
+  for (const [i, page] of pages.entries()) {
     let html = replaceOnce(template, '</head>', `${headTags(page)}</head>`)
-    html = replaceOnce(html, '<div id="app"></div>', `<div id="app">${await render(page.path)}</div>`)
+    html = replaceOnce(html, '&display=swap', `&display=swap&text=${text}`)
+    html = replaceOnce(html, '<div id="app"></div>', `<div id="app">${bodies[i]}</div>`)
     const file = path.join(dist, page.path, 'index.html')
     fs.mkdirSync(path.dirname(file), { recursive: true })
     fs.writeFileSync(file, html)

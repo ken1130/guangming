@@ -84,7 +84,7 @@ const categories = productCategories.map((category) => ({
 </template>
 
 <style scoped>
-.catalog { padding-block: var(--section) 0; }
+.catalog { padding-block: var(--section) 0; scroll-margin-top: calc(var(--sticky-h) - 24px); }
 .catalog-head { margin-bottom: clamp(20px, 4vw, 48px); }
 .catalog-head p { color: var(--ink-soft); }
 
@@ -98,7 +98,7 @@ const categories = productCategories.map((category) => ({
 /* 類別選單 */
 .cat-nav {
   position: sticky;
-  top: calc(var(--header-h) + 20px);
+  top: calc(var(--sticky-h) + 20px);
   display: grid;
   gap: 2px;
 }
@@ -167,7 +167,7 @@ const categories = productCategories.map((category) => ({
 @media (max-width: 900px) {
   .catalog-body { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .cat-nav {
-    top: var(--header-h);
+    top: var(--sticky-h);
     z-index: 10;
     display: flex;
     gap: 4px;
@@ -179,6 +179,8 @@ const categories = productCategories.map((category) => ({
     border-bottom: 1px solid var(--mint-line);
   }
   .cat-nav::-webkit-scrollbar { display: none; }
+  /* 除了頁首，還要讓開類別選單 */
+  .category { scroll-margin-top: calc(var(--sticky-h) + 80px); }
 }
 @media (max-width: 480px) {
   .shelf { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }

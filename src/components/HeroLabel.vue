@@ -42,6 +42,7 @@ const lineup = [
           :width="item.width"
           :height="item.height"
           :alt="item.alt"
+          :fetchpriority="item.phone ? 'high' : undefined"
         />
       </li>
     </ul>

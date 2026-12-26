@@ -1,4 +1,4 @@
-import { createRouter } from 'vue-router'
+import { createRouter, START_LOCATION } from 'vue-router'
 import HomePage from '../components/HomePage.vue'
 import AboutPage from '../components/AboutPage.vue'
 import { findPage, pageUrl } from '../data/seo'
@@ -10,8 +10,11 @@ const routes = [
   { path: '/:pathMatch(.*)*', redirect: '/' }
 ]
 
-// 錨點捲動時要讓開固定頁首（手機版目錄還多一列類別選單）
-const anchorOffset = () => (window.innerWidth <= 900 ? 152 : 96)
+// 錨點捲動時要讓開固定頁首，距離寫在各區塊 CSS 的 scroll-margin-top
+function anchorOffset(hash) {
+  const el = document.getElementById(hash.slice(1))
+  return el ? parseFloat(getComputedStyle(el).scrollMarginTop) : 0
+}
 
 // 換頁時同步更新標題、描述與正式網址（首次載入的內容已寫在 HTML 裡）
 function updateHead(path) {
@@ -28,9 +31,12 @@ export function createAppRouter(history) {
     routes,
     scrollBehavior(to, from, savedPosition) {
       if (savedPosition) return savedPosition
+      const firstLoad = from === START_LOCATION
+      // 剛進站時客人可能已經開始往下滑（或瀏覽器已停在錨點），不要再把畫面拉走
+      if (firstLoad && window.scrollY > 0) return false
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      const behavior = !reduceMotion && to.path === from.path ? 'smooth' : 'auto'
-      if (to.hash) return { el: to.hash, top: anchorOffset(), behavior }
+      const behavior = !firstLoad && !reduceMotion && to.path === from.path ? 'smooth' : 'auto'
+      if (to.hash) return { el: to.hash, top: anchorOffset(to.hash), behavior }
       return { top: 0, behavior }
     }
   })

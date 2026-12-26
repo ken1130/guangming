@@ -28,4 +28,12 @@ import { company } from '../data/company'
   .btn { font-size: 1.125rem; }
   .mobile { background: var(--mint); color: var(--green-deep); }
 }
+@media (max-width: 350px) {
+  .btn { padding-inline: 14px; }
+}
+/* 手機橫放：撥號列變矮，不要擋住商品 */
+@media (max-width: 760px) and (max-height: 480px) {
+  .call-bar { padding-top: 6px; padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+  .btn { min-height: 44px; padding-block: 6px; }
+}
 </style>

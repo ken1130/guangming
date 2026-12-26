@@ -22,11 +22,18 @@
   --gutter: clamp(18px, 4vw, 40px);
   --section: clamp(64px, 9vw, 120px);
   --header-h: 72px;
+  /* 固定在畫面上方的頁首高度，錨點與類別選單都以此讓位 */
+  --sticky-h: var(--header-h);
+}
+/* 手機橫放時畫面很矮，頁首不固定，把空間留給商品 */
+@media (max-height: 480px) {
+  :root { --sticky-h: 0px; }
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { -webkit-text-size-adjust: 100%; }
+[id] { scroll-margin-top: calc(var(--sticky-h) + 24px); }
 
 body {
   background: var(--white);
