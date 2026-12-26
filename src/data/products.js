@@ -29,7 +29,7 @@ export const productCategories = [
     desc: '衛生紙、擦手紙、濕紙巾',
     products: [
       { name: '擦手紙', image: 'towel-hand', spec: '100% 純紙漿，觸感好\nISO 認證工廠製造' },
-      { name: '優活大抽衛生紙', image: 'livi-pull', spec: '100 抽／包' },
+      { name: '優活大抽衛生紙', image: 'livi-pull', spec: '96 包／箱' },
       { name: '優活大捲衛生紙', image: 'livi-jumbo', spec: '12 大捲／箱' },
       { name: '優活小捲衛生紙', image: 'livi-roll', spec: '60 捲／箱' },
       { name: '優活小抽', image: 'livi-small', spec: '300 抽／包', scale: 0.86 },
