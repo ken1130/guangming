@@ -34,9 +34,9 @@ export const productCategories = [
       { name: '優活小捲衛生紙', image: 'livi-roll', spec: '60 捲／箱' },
       { name: '優活小抽', image: 'livi-small', spec: '300 抽／包', scale: 0.86 },
       { name: '抽取式衛生紙', image: 'jiaocai-pull', spec: '48 包／箱\n100% 原生紙漿' },
-      { name: '正隆平板衛生紙', image: 'flat-tissue', spec: '雪柔 6 包入' },
+      { name: '正隆平板衛生紙', image: 'flat-tissue' },
       { name: '濕紙巾', image: 'paper-towel', spec: '900 條／箱' },
-      { name: '嬌采大捲衛生紙', image: 'jiaocai-jumbo', spec: '12 入（3 入 × 4 袋）' }
+      { name: '嬌采大捲衛生紙', image: 'jiaocai-jumbo', spec: '12 入（3 入 × 4 袋）\nISO 認證工廠製造' }
     ]
   },
   {
@@ -44,11 +44,11 @@ export const productCategories = [
     name: '環保垃圾袋',
     desc: '小到超大五種尺寸',
     products: [
-      { name: '垃圾袋（小）', image: 'bag-s', spec: '48 × 62 cm', scale: 0.76 },
-      { name: '垃圾袋（中）', image: 'bag-m', spec: '56 × 68 cm', scale: 0.84 },
-      { name: '垃圾袋（大）', image: 'bag-l', spec: '64 × 78 cm', scale: 0.92 },
-      { name: '垃圾袋（特大）', image: 'bag-xl', spec: '72 × 92 cm' },
-      { name: '捲筒厚清潔袋（超大）', image: 'bag-xxl', spec: '95 × 120 cm\n黑色、灰色' }
+      { name: '垃圾袋（小）', image: 'bag-s', spec: '48 × 62 cm\n30 入／箱', scale: 0.76 },
+      { name: '垃圾袋（中）', image: 'bag-m', spec: '56 × 68 cm\n30 入／箱', scale: 0.84 },
+      { name: '垃圾袋（大）', image: 'bag-l', spec: '64 × 78 cm\n30 入／箱', scale: 0.92 },
+      { name: '垃圾袋（特大）', image: 'bag-xl', spec: '72 × 92 cm\n30 入／箱' },
+      { name: '捲筒厚清潔袋（超大）', image: 'bag-xxl', spec: '95 × 120 cm\n黑色、灰色\n6 大捲／箱' }
     ]
   },
   {
