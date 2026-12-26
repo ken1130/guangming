@@ -70,7 +70,7 @@ const values = [
   align-items: center;
   padding-block: clamp(32px, 5vw, 72px) var(--section);
 }
-.intro h1 { font-size: clamp(2.125rem, 1.4rem + 3.2vw, 3.75rem); margin-bottom: 24px; }
+.intro h1 { font-size: calc(clamp(2.125rem, 1.4rem + 3.2vw, 3.75rem) * var(--grow)); margin-bottom: 24px; }
 .intro p { max-width: 32em; }
 .intro p + p { margin-top: 12px; }
 .intro img { width: min(100%, 380px); justify-self: center; }

@@ -51,11 +51,11 @@ h2 { margin-bottom: 32px; }
 .year {
   font-family: var(--display);
   font-weight: 900;
-  font-size: 2.25rem;
+  font-size: calc(2.25rem * var(--grow));
   line-height: 1.2;
   color: var(--green);
 }
-h3 { font-size: 1.125rem; margin: 6px 0; }
+h3 { font-size: calc(1.125rem * var(--grow)); margin: 6px 0; }
 .paper p { font-size: var(--text-s); color: var(--ink-soft); line-height: 1.7; }
 
 @media (max-width: 1000px) {

@@ -37,7 +37,7 @@ h2 { margin-bottom: 20px; }
   width: fit-content;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem);
+  font-size: calc(clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem) * var(--fit));
   line-height: 1.25;
   color: var(--green);
   white-space: nowrap;

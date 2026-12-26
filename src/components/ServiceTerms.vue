@@ -41,7 +41,7 @@ dt {
 }
 @media (max-width: 520px) {
   dl { grid-template-columns: 1fr; gap: 14px; }
-  dl > div { display: grid; grid-template-columns: 4em 1fr; gap: 12px; align-items: baseline; }
-  dt { font-size: 1.125rem; }
+  dl > div { display: grid; grid-template-columns: calc(4.25rem * var(--zoom)) 1fr; gap: 12px; align-items: baseline; }
+  dt { font-size: calc(1.125rem * var(--grow)); }
 }
 </style>

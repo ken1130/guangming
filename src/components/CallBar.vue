@@ -25,7 +25,7 @@ import { company } from '../data/company'
     background: var(--white);
     border-top: 1px solid var(--mint-line);
   }
-  .btn { font-size: 1.125rem; }
+  .btn { font-size: calc(1.125rem * var(--fit)); }
   .mobile { background: var(--mint); color: var(--green-deep); }
 }
 @media (max-width: 350px) {

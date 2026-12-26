@@ -70,7 +70,7 @@ const lineup = [
 .label-name {
   font-family: var(--display);
   font-weight: 900;
-  font-size: 10.4cqw;
+  font-size: calc(10.4cqw * var(--fit));
   line-height: 1.12;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -79,13 +79,13 @@ const lineup = [
   display: inline-block;
   font-family: var(--display);
   font-weight: 900;
-  font-size: 7.3cqw;
+  font-size: calc(7.3cqw * var(--fit));
   line-height: 1.15;
   white-space: nowrap;
 }
 .tel:hover { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.12em; }
 .label-side { padding-bottom: 1cqw; }
-h1 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); margin-bottom: 8px; }
+h1 { font-size: calc(clamp(1.5rem, 1.2rem + 1vw, 1.875rem) * var(--grow)); margin-bottom: 8px; }
 .label-side p { margin-bottom: 20px; }
 
 .lineup {
@@ -117,9 +117,9 @@ h1 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); margin-bottom: 8px; }
 }
 
 @media (max-width: 1000px) {
-  .label { grid-template-columns: 1fr; align-items: start; }
-  .label-name { font-size: 15.4cqw; letter-spacing: 0; }
-  .tel { font-size: 10.6cqw; }
+  .label { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .label-name { font-size: calc(15.4cqw * var(--fit)); letter-spacing: 0; }
+  .tel { font-size: calc(10.6cqw * var(--fit)); }
   .label-side { max-width: 34em; }
 }
 @media (max-width: 760px) {

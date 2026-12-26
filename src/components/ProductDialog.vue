@@ -66,6 +66,7 @@ dialog::backdrop { background: rgba(3, 40, 26, 0.72); }
   margin-top: 20px;
 }
 .info p { white-space: pre-line; color: var(--ink-soft); }
+.info .btn { font-size: calc(1.0625rem * var(--fit)); }
 .close {
   position: absolute;
   top: 12px;

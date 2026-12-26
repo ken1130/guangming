@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <meta name="theme-color" content="#05704a">
 
+    <!-- LINE 等 App 內建的瀏覽器會依手機字體設定強制放大所有文字，先量出倍率，由 base.css 換算 -->
+    <script>
+      (function (root) {
+        var probe = document.createElement('div')
+        probe.style.cssText = 'position:absolute;visibility:hidden;font-size:100px;line-height:1'
+        probe.textContent = '字'
+        root.appendChild(probe)
+        var scale = probe.offsetHeight / 100
+        root.removeChild(probe)
+        if (scale > 1) root.style.setProperty('--text-scale', scale)
+      })(document.documentElement)
+    </script>
+
     <!-- 標題、描述、canonical、分享預覽與結構化資料由 src/data/seo.js 在建置時寫入 -->
     <title>光明清潔企業社</title>
 

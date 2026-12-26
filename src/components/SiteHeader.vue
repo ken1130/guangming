@@ -34,7 +34,7 @@ import { company } from '../data/company'
   color: var(--white);
   font-family: var(--display);
   font-weight: 900;
-  font-size: 1.1875rem;
+  font-size: calc(1.1875rem * var(--fit));
   line-height: 1;
   padding: 12px 14px;
   border-radius: 8px;
@@ -46,6 +46,7 @@ import { company } from '../data/company'
   align-items: center;
   min-height: 44px;
   padding: 0 8px;
+  font-size: calc(1.0625rem * var(--fit));
   font-weight: 500;
   white-space: nowrap;
 }
@@ -53,7 +54,7 @@ import { company } from '../data/company'
 .phone {
   font-family: var(--display);
   font-weight: 900;
-  font-size: 1.375rem;
+  font-size: calc(1.375rem * var(--fit));
   color: var(--green);
   white-space: nowrap;
 }
@@ -67,7 +68,7 @@ import { company } from '../data/company'
   .phone, .wide { display: none; }
 }
 @media (max-width: 380px) {
-  .logo { font-size: 1rem; padding: 11px 10px; }
+  .logo { font-size: calc(1rem * var(--fit)); padding: 11px 10px; }
   .nav a { padding: 0 6px; }
 }
 </style>

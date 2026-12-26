@@ -34,9 +34,13 @@ li { flex-basis: 0; min-width: 0; }
   padding-bottom: 8%;
   border-radius: 3px 3px 8px 8px;
   color: var(--white);
-  font-size: clamp(0.75rem, 1.5vw, 1rem);
+  font-size: calc(clamp(0.75rem, 1.5vw, 1rem) * var(--fit));
   line-height: 1.35;
 }
 .bag.dark { color: var(--ink); }
 .bag b { font-family: var(--display); font-weight: 900; font-size: 1.35em; }
+
+@media (max-width: 350px) {
+  .bag { font-size: calc(0.6875rem * var(--fit)); }
+}
 </style>

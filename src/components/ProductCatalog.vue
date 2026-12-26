@@ -105,6 +105,7 @@ const categories = productCategories.map((category) => ({
 .cat-nav a {
   padding: 10px 14px;
   border-radius: 8px;
+  font-size: calc(1.0625rem * var(--fit));
   font-weight: 500;
   line-height: 1.4;
   white-space: nowrap;
@@ -160,7 +161,7 @@ const categories = productCategories.map((category) => ({
 .product:hover img { transform: translateY(-6px); }
 .product:focus-visible { outline-offset: -3px; }
 .tag { display: grid; padding: 10px 14px 0; line-height: 1.45; }
-.tag-name { font-weight: 700; }
+.tag-name { font-weight: 700; text-wrap: balance; }
 .tag-spec { white-space: pre-line; font-size: var(--text-s); color: var(--ink-soft); }
 .product:hover .tag-name { color: var(--green); }
 
@@ -186,5 +187,8 @@ const categories = productCategories.map((category) => ({
   .shelf { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
   .stage { height: 156px; padding: 0 10px; }
   .tag { padding-inline: 6px; }
+  /* 兩欄並排很窄，手機字體調大時最多放大 1.15 倍，品名才不會折到只剩一個字 */
+  .tag-name { font-size: calc(1.0625rem * min(var(--text-scale), 1.15) / var(--text-scale)); }
+  .tag-spec { font-size: calc(0.9375rem * min(var(--text-scale), 1.15) / var(--text-scale)); }
 }
 </style>
