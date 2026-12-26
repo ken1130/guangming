@@ -11,7 +11,7 @@ const cup = productImage('cup-hero')
 const values = [
   { name: '品質', desc: '每一項進貨都親自挑選把關，耐用、量足，才是商家要的。' },
   { name: '誠信', desc: '價格實實在在，不強迫推銷。' },
-  { name: '可靠', desc: '叫貨不耽誤，三十多年來這是基本功。' },
+  { name: '可靠', desc: '叫貨不耽誤，三十多年來秉持這項服務。' },
   { name: '長久', desc: '和老客戶一起走過 30 餘年，期許再一個 30 年。' }
 ]
 </script>
